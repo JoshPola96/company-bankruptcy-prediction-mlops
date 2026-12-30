@@ -115,8 +115,8 @@ Ensure you have the following installed on your machine:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/company-bankrupt-prediction.git
-cd company-bankrupt-prediction
+git clone https://github.com/JoshPola96/company-bankruptcy-prediction-mlops.git
+cd company-bankruptcy-prediction-mlops
 ```
 
 ### Step 2: Set Up Kaggle CLI Authentication
